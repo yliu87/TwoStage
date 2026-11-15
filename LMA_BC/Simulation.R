@@ -253,23 +253,4 @@ run.sim <- function(
 # simulation study
 #--------------------------------------------------------------------------------
 ## data generation
-# save.data(n = 450, rel = "high", nsim = 500)
-# save.data(n = 450, rel = "med", nsim = 500)
-# save.data(n = 450, rel = "low", nsim = 500)
-# save.data(n = 150, rel = "high", nsim = 500)
-# save.data(n = 150, rel = "med", nsim = 500)
-# save.data(n = 150, rel = "low", nsim = 500)
-# save.data(n = 50, rel = "high", nsim = 500)
-# save.data(n = 50, rel = "med", nsim = 500)
-# save.data(n = 50, rel = "low", nsim = 500)
-
-# run simulation
-# run.sim(n = 50, rel = "high", reps = 1:500)
-# run.sim(n = 150, rel = "high", reps = 1:500)
-# run.sim(n = 450, rel = "high", reps = 1:500)
-# run.sim(n = 50, rel = "med", reps = 1:500)
-# run.sim(n = 150, rel = "med", reps = 1:500)
-# run.sim(n = 450, rel = "med", reps = 1:500)
-# run.sim(n = 50, rel = "low", reps = 1:500)
-# run.sim(n = 150, rel = "low", reps = 1:500)
-# run.sim(n = 450, rel = "low", reps = 1:500)
+# save.data(n = 40, rel = "high", nsim = 500)

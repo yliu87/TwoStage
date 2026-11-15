@@ -13,7 +13,7 @@ echo "Start: $(date)"
 echo "Working dir: $(pwd)"
 echo "============================================"
 
-for n in 50 150 450; do
+for n in 40 150 450; do
   rel="high"
   log="logs/n${n}_${rel}.log"
   echo "[launch] n=${n}, rel=${rel}  ->  ${log}"

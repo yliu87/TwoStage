@@ -7,7 +7,7 @@
 # import simulation results
 theta0 <- c(0.3, 0.4, 0.4, 0.2)  # true parameters
 comm <- c("high")  # communality
-nobsn <- c(50, 150, 450)  # sample size
+nobsn <- c(40, 150, 450)  # sample size
 par <- c(2, 4, 1)  # parameters
 
 # main loop
@@ -65,7 +65,16 @@ for ( c in seq_along(comm) )
         (sqrt( mean(res$se.bc[, par[p]]^2, na.rm = T) ) - empse[2]) / empse[2],
         NA 
       )
-      tabn <- cbind(tabn, rbias, empse, rbse)
+      
+      # C95: Coverage of 95% Wald-type confidence interval
+      c95 <- c(
+        NA,
+        mean( abs(res$estim.bc[, par[p]] - theta0[par[p]]) <=
+                1.96 * res$se.bc[, par[p]], na.rm = TRUE ),
+        NA
+      )
+      
+      tabn <- cbind(tabn, rbias, empse, rbse, c95)
     }
     tab <- rbind(tab, tabn)
   }
